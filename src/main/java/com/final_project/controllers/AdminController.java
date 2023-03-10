@@ -32,7 +32,7 @@ public class AdminController {
 	 * ako nije vratio gresku kreiraj ga namapiraj na DTO i vrati*/
 	@RequestMapping(method = RequestMethod.POST)
 	public ResponseEntity<?> createAdmin(@RequestBody CreateAdminDTO newAdmin) {
-		AdminEntity admin = adminService.GetByUsername(newAdmin.getUsername());
+		AdminEntity admin = adminService.getByUsername(newAdmin.getUsername());
 		
 		if (admin != null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Admin with that username already exists."), HttpStatus.BAD_REQUEST);
@@ -42,7 +42,7 @@ public class AdminController {
 			return new ResponseEntity<RESTError>(new RESTError(2, "Passwords do not match."), HttpStatus.BAD_REQUEST);
 		}
 		
-		admin = adminService.CreateAdmin(newAdmin);
+		admin = adminService.createAdmin(newAdmin);
 
 		AdminDTO adminDTO = new AdminDTO(admin);
 
@@ -56,7 +56,7 @@ public class AdminController {
 	 * vrati sve dto-ove*/
 	@RequestMapping(method = RequestMethod.GET)
 	public ResponseEntity<?> getAll() {
-		Iterable<AdminEntity> admins = adminService.GetAll();
+		Iterable<AdminEntity> admins = adminService.getAll();
 		
 		List<AdminDTO> adminsReturn = new ArrayList<AdminDTO>();
 		for (AdminEntity admin : admins) {
@@ -71,7 +71,7 @@ public class AdminController {
 	 * ako postoji namapiraj ga na dto i vrati*/
 	@RequestMapping(method = RequestMethod.GET, path = "/{id}")
 	public ResponseEntity<?> getById(@PathVariable Integer id) {
-		AdminEntity admin = adminService.GetById(id);
+		AdminEntity admin = adminService.getById(id);
 
 		if (admin == null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
@@ -91,20 +91,13 @@ public class AdminController {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Ids do not match."), HttpStatus.BAD_REQUEST);
 		}
 		
-		AdminEntity currentAdmin = adminService.GetById(id);
+		AdminEntity currentAdmin = adminService.getById(id);
 		if (currentAdmin == null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
 		}
 		
-		//ako nije uneo novi pass
-		//ako ta uneta ako je null ili  ne odgovara pass u BP
-		/*if (!updatedAdmin.getNewPassword().isEmpty()) {
-			if (updatedAdmin.getCurrentPassword() == null || !updatedAdmin.getCurrentPassword().equals(currentAdmin.getPassword())) {
-				return new ResponseEntity<RESTError>(new RESTError(1, "Wrong current password."), HttpStatus.BAD_REQUEST);
-			}
-		}*/
 		
-		currentAdmin = adminService.UpdateAdmin(currentAdmin, updatedAdmin);
+		currentAdmin = adminService.updateAdmin(currentAdmin, updatedAdmin);
 		AdminDTO adminDTO = new AdminDTO(currentAdmin);
 		return new ResponseEntity<AdminDTO>(adminDTO, HttpStatus.OK);
 	}
@@ -116,13 +109,13 @@ public class AdminController {
 	 * namapiraj obrisanog admina na dto i vrati ga*/
 	@RequestMapping(method = RequestMethod.DELETE, path = "/{id}")
 	public ResponseEntity<?> deleteAdmin(@PathVariable Integer id) {
-		AdminEntity admin = adminService.GetById(id);
+		AdminEntity admin = adminService.getById(id);
 
 		if (admin == null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
 		}
 
-		admin = adminService.DeleteAdmin(admin);
+		admin = adminService.deleteAdmin(admin);
 		AdminDTO adminDTO = new AdminDTO(admin);
 				
 		return new ResponseEntity<AdminDTO>(adminDTO, HttpStatus.OK);

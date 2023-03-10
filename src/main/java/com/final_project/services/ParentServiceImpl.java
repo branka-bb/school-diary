@@ -21,7 +21,7 @@ public class ParentServiceImpl implements ParentService{
 	
 	
 	@Override
-	public ParentEntity CreateParent(CreateParentDTO newParent) {
+	public ParentEntity createParent(CreateParentDTO newParent) {
 		ParentEntity parent = new ParentEntity();
 		parent.setPassword(newParent.getPassword());
 		parent.setFirstName(newParent.getFirstName());
@@ -35,25 +35,25 @@ public class ParentServiceImpl implements ParentService{
 	}
 
 	@Override
-	public Iterable<ParentEntity> GetAll() {
+	public Iterable<ParentEntity> getAll() {
 		return parentRepository.findAll();
 	}
 	
 	
 	@Override
-	public Optional<ParentEntity> GetById(int id) {
+	public Optional<ParentEntity> getById(int id) {
 		return parentRepository.findById(id);
 	}
 
 	@Override
-	public ParentEntity GetByUsername(String username) {
+	public ParentEntity getByUsername(String username) {
 		return parentRepository.findByUsername(username);
 	}
 
 	
 
 	@Override
-	public ParentEntity UpdateParent(ParentEntity currentParent, UpdateParentDTO updatedParent) {
+	public ParentEntity updateParent(ParentEntity currentParent, UpdateParentDTO updatedParent) {
 		if (updatedParent.getFirstName() != null) {
 			currentParent.setFirstName(updatedParent.getFirstName());
 		}
@@ -71,7 +71,7 @@ public class ParentServiceImpl implements ParentService{
 
 	
 	@Override
-	public ParentEntity DeleteParent(ParentEntity parent) {
+	public ParentEntity deleteParent(ParentEntity parent) {
 		parentRepository.delete(parent);
 
 		return parent;

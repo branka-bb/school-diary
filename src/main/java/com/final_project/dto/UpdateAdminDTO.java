@@ -5,6 +5,7 @@ import javax.validation.constraints.Size;
 
 public class UpdateAdminDTO {
 	
+	@NotNull(message = "Admin id must be provided.")
 	private Integer id;
 
 	@NotNull(message = "First name must be provided.")

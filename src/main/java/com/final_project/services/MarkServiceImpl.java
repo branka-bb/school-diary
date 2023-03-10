@@ -17,12 +17,12 @@ public class MarkServiceImpl implements MarkService {
 	public MarkRepository markRepository;
 	
 	@Override
-	public MarkEntity RateStudent(MarkEntity mark) {
+	public MarkEntity rateStudent(MarkEntity mark) {
 		return markRepository.save(mark);
 	}
 	
 	@Override
-	public Iterable<MarkEntity> GetStudentMarks(Integer studentId, Semestar semestar, String subjectName) {
+	public Iterable<MarkEntity> getStudentMarks(Integer studentId, Semestar semestar, String subjectName) {
 		if (semestar != null) {
 			if (subjectName != null && ! subjectName.isEmpty()) {
 				return	markRepository.findAllByStudentIdAndSemestarAndClassSubjectSubjectNameStartsWithIgnoreCase(studentId, semestar, subjectName);
@@ -37,12 +37,12 @@ public class MarkServiceImpl implements MarkService {
 	}
 
 	@Override
-	public Iterable<MarkEntity> GetAll() {
+	public Iterable<MarkEntity> getAll() {
 		return markRepository.findAll();
 	}
 	
 	@Override
-	public MarkEntity UpdateMarkValue(MarkEntity mark, MarkValue value) {
+	public MarkEntity updateMarkValue(MarkEntity mark, MarkValue value) {
 		mark.setMarkValue(value);
 		
 		mark = markRepository.save(mark);
@@ -51,12 +51,9 @@ public class MarkServiceImpl implements MarkService {
 	}
 	
 	@Override
-	public Optional<MarkEntity> GetById(Integer id) {
+	public Optional<MarkEntity> getById(Integer id) {
 		return markRepository.findById(id);
 	}
 	
-//	@Override
-//	public Iterable<MarkEntity> GetStudentsMarksForSemestar(Integer studentId, Semestar semestar) {
-//		return markRepository.findAllByStudentIdAndSemestar(studentId, semestar);
-//	}
+
 }

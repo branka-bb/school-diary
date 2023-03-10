@@ -9,7 +9,6 @@ import com.final_project.dto.CreateStudentDTO;
 import com.final_project.dto.UpdateStudentDTO;
 import com.final_project.entities.ParentEntity;
 import com.final_project.entities.Role;
-import com.final_project.entities.SchoolClassEntity;
 import com.final_project.entities.StudentEntity;
 import com.final_project.repositories.ParentRepository;
 import com.final_project.repositories.SchoolClassRepository;
@@ -28,7 +27,7 @@ public class StudentServiceImpl implements StudentService{
 	public ParentRepository parentRepository;
 	
 	@Override
-	public StudentEntity CreateStudent(CreateStudentDTO newStudent) {
+	public StudentEntity createStudent(CreateStudentDTO newStudent) {
 		StudentEntity student = new StudentEntity();
 		student.setPassword(newStudent.getPassword());
 		student.setFirstName(newStudent.getFirstName());
@@ -50,22 +49,22 @@ public class StudentServiceImpl implements StudentService{
 	}
 
 	@Override
-	public Iterable<StudentEntity> GetAll() {
+	public Iterable<StudentEntity> getAll() {
 		return studentRepository.findAll();
 	}
 
 	@Override
-	public Optional<StudentEntity> GetById(int id) {
+	public Optional<StudentEntity> getById(int id) {
 		return studentRepository.findById(id);
 	}
 
 	@Override
-	public StudentEntity GetByUsername(String username) {
+	public StudentEntity getByUsername(String username) {
 		return studentRepository.findByUsername(username);
 	}
 
 	@Override
-	public StudentEntity UpdateStudent(StudentEntity currentStudent, UpdateStudentDTO updatedStudent) {
+	public StudentEntity updateStudent(StudentEntity currentStudent, UpdateStudentDTO updatedStudent) {
 		if (updatedStudent.getFirstName() != null) {
 			currentStudent.setFirstName(updatedStudent.getFirstName());
 		}
@@ -79,14 +78,14 @@ public class StudentServiceImpl implements StudentService{
 	}
 
 	@Override
-	public StudentEntity DeleteStudent(StudentEntity student) {
+	public StudentEntity deleteStudent(StudentEntity student) {
 		studentRepository.delete(student);
 
 		return student;
 	}
 
 	@Override
-	public StudentEntity SetParentForStudent(StudentEntity student, ParentEntity parent) {
+	public StudentEntity setParentForStudent(StudentEntity student, ParentEntity parent) {
 		
 		student.setParent(parent);
 		studentRepository.save(student);

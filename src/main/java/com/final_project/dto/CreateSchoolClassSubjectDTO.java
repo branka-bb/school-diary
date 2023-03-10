@@ -1,23 +1,21 @@
 package com.final_project.dto;
 
-import com.final_project.entities.SchoolClassEntity;
-import com.final_project.entities.SubjectEntity;
-import com.final_project.entities.TeacherEntity;
+import javax.validation.constraints.NotNull;
 
-public class CreateSubjectDTO {
+public class CreateSchoolClassSubjectDTO {
 
+	@NotNull(message = "Weekly hours must be provided.")
 	private Integer weeklyHours;
-	
+	@NotNull(message = "School class id must be provided.")
 	private Integer schoolClassId;
-	
+	@NotNull(message = "Subject id must be provided.")
 	private Integer subjectId;
-	
 	private Integer teacherId;
 
 	/**
 	 * 
 	 */
-	public CreateSubjectDTO() {
+	public CreateSchoolClassSubjectDTO() {
 		super();
 		// TODO Auto-generated constructor stub
 	}
@@ -28,7 +26,7 @@ public class CreateSubjectDTO {
 	 * @param subjectId
 	 * @param teacherId
 	 */
-	public CreateSubjectDTO(Integer weeklyHours, Integer schoolClassId, Integer subjectId, Integer teacherId) {
+	public CreateSchoolClassSubjectDTO(Integer weeklyHours, Integer schoolClassId, Integer subjectId, Integer teacherId) {
 		super();
 		this.weeklyHours = weeklyHours;
 		this.schoolClassId = schoolClassId;

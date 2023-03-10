@@ -7,15 +7,10 @@ public class ParentDTO {
 
 	
 	private Integer id;
-
 	private String firstName;
-
 	private String lastName;
-
 	private String username;
-	
 	private Role role;
-	
 	private String email;
 
 	/**

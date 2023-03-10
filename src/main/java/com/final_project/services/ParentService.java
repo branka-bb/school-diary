@@ -8,12 +8,12 @@ import com.final_project.entities.ParentEntity;
 
 public interface ParentService {
 
-	public ParentEntity CreateParent(CreateParentDTO newParent);
-	public Iterable<ParentEntity> GetAll();
-	public Optional<ParentEntity> GetById(int id);
-	public ParentEntity GetByUsername(String username);
-	public ParentEntity UpdateParent(ParentEntity currentParent, UpdateParentDTO updatedParent);
-	public ParentEntity DeleteParent(ParentEntity parent);
+	public ParentEntity createParent(CreateParentDTO newParent);
+	public Iterable<ParentEntity> getAll();
+	public Optional<ParentEntity> getById(int id);
+	public ParentEntity getByUsername(String username);
+	public ParentEntity updateParent(ParentEntity currentParent, UpdateParentDTO updatedParent);
+	public ParentEntity deleteParent(ParentEntity parent);
 	
 	
 }

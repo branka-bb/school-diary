@@ -7,12 +7,12 @@ import com.final_project.entities.AdminEntity;
 public interface AdminService {
 	
 	
-	public AdminEntity CreateAdmin(CreateAdminDTO newAdmin);
-	public Iterable<AdminEntity> GetAll();
-	public AdminEntity GetById(int id);
-	public AdminEntity GetByUsername(String username);
-	public AdminEntity UpdateAdmin(AdminEntity currentAdmin, UpdateAdminDTO updatedAdmin);
-	public AdminEntity DeleteAdmin(AdminEntity admin);
+	public AdminEntity createAdmin(CreateAdminDTO newAdmin);
+	public Iterable<AdminEntity> getAll();
+	public AdminEntity getById(int id);
+	public AdminEntity getByUsername(String username);
+	public AdminEntity updateAdmin(AdminEntity currentAdmin, UpdateAdminDTO updatedAdmin);
+	public AdminEntity deleteAdmin(AdminEntity admin);
 	
 
 

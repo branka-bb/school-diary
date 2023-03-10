@@ -1,0 +1,979 @@
+2023-03-10 14:18:12.865  INFO 13964 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 13964 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:18:12.878  INFO 13964 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:18:13.003  INFO 13964 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:18:13.003  INFO 13964 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:18:14.383  INFO 13964 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:18:14.567  INFO 13964 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 170 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:18:15.482  INFO 13964 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:18:15.511  INFO 13964 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:18:15.511  INFO 13964 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:18:15.656  INFO 13964 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:18:15.656  INFO 13964 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2652 ms
+2023-03-10 14:18:16.315  INFO 13964 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:18:16.779  INFO 13964 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:18:18.071  INFO 13964 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:18:18.552  WARN 13964 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'schoolClassSubjectController': Unsatisfied dependency expressed through field 'schoolClassService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.final_project.services.SchoolClassService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2023-03-10 14:18:18.553  INFO 13964 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:18:18.557  INFO 13964 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 14:18:18.570  INFO 13964 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 14:18:18.574  INFO 13964 --- [restartedMain] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:18:18.596  INFO 13964 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2023-03-10 14:18:18.629 ERROR 13964 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field schoolClassService in com.final_project.controllers.SchoolClassSubjectController required a bean of type 'com.final_project.services.SchoolClassService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.final_project.services.SchoolClassService' in your configuration.
+
+2023-03-10 14:19:17.087  INFO 24584 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 24584 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:19:17.099  INFO 24584 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:19:17.178  INFO 24584 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:19:17.178  INFO 24584 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:19:18.128  INFO 24584 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:19:18.274  INFO 24584 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 129 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:19:19.276  INFO 24584 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:19:19.313  INFO 24584 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:19:19.313  INFO 24584 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:19:19.584  INFO 24584 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:19:19.588  INFO 24584 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2409 ms
+2023-03-10 14:19:20.343  INFO 24584 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:19:20.749  INFO 24584 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:19:22.075  INFO 24584 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:19:22.563  WARN 24584 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'schoolClassSubjectController': Unsatisfied dependency expressed through field 'subjectService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.final_project.services.SubjectService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2023-03-10 14:19:22.564  INFO 24584 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:19:22.569  INFO 24584 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 14:19:22.580  INFO 24584 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 14:19:22.583  INFO 24584 --- [restartedMain] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:19:22.597  INFO 24584 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2023-03-10 14:19:22.632 ERROR 24584 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field subjectService in com.final_project.controllers.SchoolClassSubjectController required a bean of type 'com.final_project.services.SubjectService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.final_project.services.SubjectService' in your configuration.
+
+2023-03-10 14:19:38.114  INFO 5016 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 5016 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:19:38.125  INFO 5016 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:19:38.200  INFO 5016 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:19:38.201  INFO 5016 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:19:39.100  INFO 5016 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:19:39.236  INFO 5016 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 121 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:19:40.003  INFO 5016 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:19:40.032  INFO 5016 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:19:40.033  INFO 5016 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:19:40.179  INFO 5016 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:19:40.179  INFO 5016 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1977 ms
+2023-03-10 14:19:40.716  INFO 5016 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:19:41.087  INFO 5016 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:19:42.462  INFO 5016 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:19:43.104  WARN 5016 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:19:43.448  WARN 5016 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:19:43.651  INFO 5016 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:19:43.710  INFO 5016 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:19:43.726  INFO 5016 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 6.188 seconds (JVM running for 7.614)
+2023-03-10 14:19:45.696  INFO 5016 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 14:19:45.697  INFO 5016 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 14:19:45.699  INFO 5016 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 14:19:45.878  INFO 5016 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Started rating student.
+2023-03-10 14:19:46.066  INFO 5016 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Finished rating student.
+2023-03-10 14:22:59.077  INFO 5016 --- [http-nio-8080-exec-5] c.f.c.StudentController                  : Started rating student.
+2023-03-10 14:22:59.106  INFO 5016 --- [http-nio-8080-exec-5] c.f.c.StudentController                  : Finished rating student.
+2023-03-10 14:25:42.743  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2023-03-10 14:25:42.760  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:25:42.762  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 14:25:42.815  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:25:42.819  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 14:25:42.835  INFO 5016 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 14:25:49.103  INFO 28400 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 28400 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:25:49.117  INFO 28400 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:25:49.209  INFO 28400 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:25:49.210  INFO 28400 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:25:50.298  INFO 28400 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:25:50.445  INFO 28400 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 130 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:25:51.328  INFO 28400 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:25:51.358  INFO 28400 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:25:51.359  INFO 28400 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:25:51.535  INFO 28400 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:25:51.536  INFO 28400 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2325 ms
+2023-03-10 14:25:52.304  INFO 28400 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:25:52.977  INFO 28400 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:25:54.420  INFO 28400 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:25:55.124  WARN 28400 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:25:55.459  WARN 28400 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:25:55.666  INFO 28400 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:25:55.729  INFO 28400 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:25:55.745  INFO 28400 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.423 seconds (JVM running for 9.538)
+2023-03-10 14:26:01.277  INFO 28400 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 14:26:01.278  INFO 28400 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 14:26:01.279  INFO 28400 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 14:26:01.433  INFO 28400 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Started rating student.
+2023-03-10 14:26:20.899  INFO 28400 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Finished rating student.
+2023-03-10 14:29:00.382  INFO 19880 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 19880 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:29:00.395  INFO 19880 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:29:00.486  INFO 19880 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:29:00.487  INFO 19880 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:29:02.019  INFO 19880 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:29:02.240  INFO 19880 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 201 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:29:03.092  INFO 19880 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:29:03.117  INFO 19880 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:29:03.118  INFO 19880 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:29:03.253  INFO 19880 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:29:03.253  INFO 19880 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2765 ms
+2023-03-10 14:29:03.949  INFO 19880 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:29:04.360  INFO 19880 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:29:15.257  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:29:15.268  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:29:15.342  INFO 26176 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:29:15.343  INFO 26176 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:29:16.372  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:29:16.508  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 121 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:29:17.259  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:29:17.289  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:29:17.290  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:29:17.461  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:29:17.462  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2118 ms
+2023-03-10 14:29:18.104  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:29:18.646  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:29:19.854  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:29:20.410  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:29:20.717  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:29:20.886  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:29:20.937  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:29:20.950  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 6.268 seconds (JVM running for 7.468)
+2023-03-10 14:29:25.613  INFO 26176 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 14:29:25.613  INFO 26176 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 14:29:25.614  INFO 26176 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 14:29:25.762  INFO 26176 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Started rating student.
+2023-03-10 14:29:27.282  INFO 26176 --- [http-nio-8080-exec-2] c.f.c.StudentController                  : Finished rating student.
+2023-03-10 14:35:39.515  INFO 26176 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:35:39.549  INFO 26176 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:35:39.551  INFO 26176 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 14:35:39.567  INFO 26176 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:35:39.570  INFO 26176 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 14:35:39.582  INFO 26176 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 14:35:39.814  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:35:39.815  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:35:40.226  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:35:40.297  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 71 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:35:40.427  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:35:40.428  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:35:40.428  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:35:40.466  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:35:40.466  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 644 ms
+2023-03-10 14:35:40.536  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 14:35:40.564  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 14:35:41.022  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:35:41.218  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:35:41.331  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:35:41.389  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:35:41.405  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:35:41.411  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.689 seconds (JVM running for 387.928)
+2023-03-10 14:35:41.413  INFO 26176 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 14:35:54.819  INFO 26176 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:35:54.833  INFO 26176 --- [Thread-7] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:35:54.844  INFO 26176 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:35:54.845  INFO 26176 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2023-03-10 14:35:54.858  INFO 26176 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2023-03-10 14:35:55.048  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:35:55.049  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:35:55.338  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:35:55.398  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:35:55.504  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:35:55.505  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:35:55.506  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:35:55.549  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:35:55.549  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 496 ms
+2023-03-10 14:35:55.597  INFO 26176 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 14:35:55.609  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2023-03-10 14:35:55.626  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2023-03-10 14:35:55.627  INFO 26176 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 14:35:55.948  INFO 26176 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 14:35:55.948  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:35:56.234  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:35:56.329  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:35:56.368  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:35:56.385  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:35:56.390  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.428 seconds (JVM running for 402.908)
+2023-03-10 14:35:56.391  INFO 26176 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 14:36:18.537  INFO 26176 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:36:18.566  INFO 26176 --- [Thread-11] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:36:18.578  INFO 26176 --- [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:36:18.579  INFO 26176 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2023-03-10 14:36:18.589  INFO 26176 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
+2023-03-10 14:36:18.722  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:36:18.723  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:36:18.983  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:36:19.045  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:36:19.147  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:36:19.148  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:36:19.149  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:36:19.193  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:36:19.193  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 467 ms
+2023-03-10 14:36:19.248  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Starting...
+2023-03-10 14:36:19.263  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Start completed.
+2023-03-10 14:36:19.477  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:36:19.655  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:36:19.731  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:36:19.769  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:36:19.783  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:36:19.788  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.125 seconds (JVM running for 426.306)
+2023-03-10 14:36:19.790  INFO 26176 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 14:37:19.032  INFO 26176 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:37:19.052  INFO 26176 --- [Thread-15] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:37:19.062  INFO 26176 --- [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:37:19.063  INFO 26176 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown initiated...
+2023-03-10 14:37:19.071  INFO 26176 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown completed.
+2023-03-10 14:37:19.233  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:37:19.234  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:37:19.558  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:37:19.618  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:37:19.712  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:37:19.713  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:37:19.714  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:37:19.751  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:37:19.751  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 514 ms
+2023-03-10 14:37:19.800  INFO 26176 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 14:37:19.816  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Starting...
+2023-03-10 14:37:19.838  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Start completed.
+2023-03-10 14:37:19.838  INFO 26176 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 14:37:20.081  INFO 26176 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 14:37:20.081  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:37:20.267  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:37:20.414  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:37:20.481  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:37:20.505  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:37:20.512  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.362 seconds (JVM running for 487.03)
+2023-03-10 14:37:20.515  INFO 26176 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 14:39:33.078  INFO 26176 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:39:33.088  INFO 26176 --- [Thread-19] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:39:33.094  INFO 26176 --- [Thread-19] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:39:33.095  INFO 26176 --- [Thread-19] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown initiated...
+2023-03-10 14:39:33.101  INFO 26176 --- [Thread-19] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown completed.
+2023-03-10 14:39:33.235  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 26176 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:39:33.236  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:39:33.492  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:39:33.551  INFO 26176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:39:33.654  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:39:33.656  INFO 26176 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:39:33.656  INFO 26176 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:39:33.707  INFO 26176 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:39:33.707  INFO 26176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 468 ms
+2023-03-10 14:39:33.762  INFO 26176 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 14:39:33.772  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-6 - Starting...
+2023-03-10 14:39:33.786  INFO 26176 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-6 - Start completed.
+2023-03-10 14:39:33.787  INFO 26176 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 14:39:34.019  INFO 26176 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 14:39:34.019  INFO 26176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:39:34.255  WARN 26176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:39:34.345  WARN 26176 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:39:34.392  INFO 26176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:39:34.408  INFO 26176 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:39:34.413  INFO 26176 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.246 seconds (JVM running for 620.932)
+2023-03-10 14:39:34.415  INFO 26176 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 14:39:37.275  INFO 26176 --- [RMI TCP Connection(2)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2023-03-10 14:39:37.291  INFO 26176 --- [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:39:37.297  INFO 26176 --- [RMI TCP Connection(2)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:39:37.298  INFO 26176 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-6 - Shutdown initiated...
+2023-03-10 14:39:37.303  INFO 26176 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-6 - Shutdown completed.
+2023-03-10 14:57:42.478  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 1192 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:57:42.491  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:57:42.573  INFO 1192 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 14:57:42.573  INFO 1192 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 14:57:43.540  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:57:43.682  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 127 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:57:44.423  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:57:44.447  INFO 1192 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:57:44.447  INFO 1192 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:57:44.584  INFO 1192 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:57:44.584  INFO 1192 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2010 ms
+2023-03-10 14:57:44.767  INFO 1192 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 14:57:44.840  INFO 1192 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 14:57:45.049  INFO 1192 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 14:57:45.185  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 14:57:45.555  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 14:57:45.595  INFO 1192 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 14:57:46.754  INFO 1192 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 14:57:46.771  INFO 1192 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:57:47.355  WARN 1192 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:57:47.876  WARN 1192 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:57:48.053  INFO 1192 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:57:48.104  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:57:48.118  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 6.505 seconds (JVM running for 7.736)
+2023-03-10 14:58:19.045  INFO 1192 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 14:58:19.069  INFO 1192 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 14:58:19.099  INFO 1192 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:58:19.102  INFO 1192 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 14:58:19.112  INFO 1192 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 14:58:19.258  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 1192 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 14:58:19.260  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 14:58:19.524  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 14:58:19.590  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 9 JPA repository interfaces.
+2023-03-10 14:58:19.702  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 14:58:19.703  INFO 1192 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 14:58:19.703  INFO 1192 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 14:58:19.750  INFO 1192 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 14:58:19.750  INFO 1192 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 487 ms
+2023-03-10 14:58:19.808  INFO 1192 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 14:58:19.818  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 14:58:19.836  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 14:58:19.837  INFO 1192 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 14:58:20.284  INFO 1192 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 14:58:20.284  INFO 1192 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 14:58:20.644  WARN 1192 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 14:58:20.739  WARN 1192 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 14:58:20.787  INFO 1192 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 14:58:20.802  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 14:58:20.807  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.628 seconds (JVM running for 40.425)
+2023-03-10 14:58:20.810  INFO 1192 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:00:30.856  INFO 1192 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 15:00:30.869  INFO 1192 --- [Thread-7] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:00:30.877  INFO 1192 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:00:30.878  INFO 1192 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2023-03-10 15:00:30.887  INFO 1192 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2023-03-10 15:00:31.022  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 1192 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:00:31.023  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:00:31.285  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:00:31.346  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:00:31.445  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:00:31.447  INFO 1192 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:00:31.447  INFO 1192 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:00:31.491  INFO 1192 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:00:31.491  INFO 1192 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 465 ms
+2023-03-10 15:00:31.541  INFO 1192 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:00:31.558  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2023-03-10 15:00:31.575  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2023-03-10 15:00:31.575  INFO 1192 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:00:31.797  INFO 1192 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:00:31.798  INFO 1192 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:00:32.012  WARN 1192 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:00:32.089  WARN 1192 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:00:32.129  INFO 1192 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:00:32.145  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:00:32.151  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.2 seconds (JVM running for 171.769)
+2023-03-10 15:00:32.153  INFO 1192 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:04:44.180  INFO 1192 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 15:04:44.200  INFO 1192 --- [Thread-11] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:04:44.211  INFO 1192 --- [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:04:44.212  INFO 1192 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2023-03-10 15:04:44.216  INFO 1192 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
+2023-03-10 15:04:44.350  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 1192 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:04:44.351  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:04:44.613  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:04:44.680  INFO 1192 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:04:44.916  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:04:44.918  INFO 1192 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:04:44.918  INFO 1192 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:04:44.988  INFO 1192 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:04:44.988  INFO 1192 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 634 ms
+2023-03-10 15:04:45.117  INFO 1192 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:04:45.131  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Starting...
+2023-03-10 15:04:45.155  INFO 1192 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Start completed.
+2023-03-10 15:04:45.155  INFO 1192 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:04:45.429  INFO 1192 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:04:45.430  INFO 1192 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:04:45.637  WARN 1192 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:04:45.725  WARN 1192 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:04:45.774  INFO 1192 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:04:45.798  INFO 1192 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:04:45.803  INFO 1192 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.519 seconds (JVM running for 425.421)
+2023-03-10 15:04:45.804  INFO 1192 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:04:45.931  INFO 1192 --- [RMI TCP Connection(2)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2023-03-10 15:04:45.943  INFO 1192 --- [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:04:45.953  INFO 1192 --- [RMI TCP Connection(2)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:04:45.954  INFO 1192 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown initiated...
+2023-03-10 15:04:45.960  INFO 1192 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown completed.
+2023-03-10 15:30:20.950  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 16824 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:30:20.962  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:30:21.037  INFO 16824 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 15:30:21.038  INFO 16824 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 15:30:21.955  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:30:22.096  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 126 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:30:22.873  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:30:22.906  INFO 16824 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:30:22.907  INFO 16824 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:30:23.066  INFO 16824 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:30:23.066  INFO 16824 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2027 ms
+2023-03-10 15:30:23.253  INFO 16824 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:30:23.327  INFO 16824 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 15:30:23.553  INFO 16824 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 15:30:23.720  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 15:30:24.145  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 15:30:24.190  INFO 16824 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:30:25.730  INFO 16824 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:30:25.751  INFO 16824 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:30:26.463  WARN 16824 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:30:26.768  WARN 16824 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:30:26.951  INFO 16824 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:30:27.019  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:30:27.035  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 6.668 seconds (JVM running for 8.217)
+2023-03-10 15:31:54.273  INFO 16824 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 15:31:54.273  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 15:31:54.275  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 15:31:54.397  INFO 16824 --- [http-nio-8080-exec-1] c.f.c.SchoolClassSubjectController       : Started creating SchoolClassSubject.
+2023-03-10 15:31:54.600 ERROR 16824 --- [http-nio-8080-exec-1] c.f.c.SchoolClassSubjectController       : Missing SchoolClass for id 10
+2023-03-10 15:32:10.750  INFO 16824 --- [http-nio-8080-exec-3] c.f.c.SchoolClassSubjectController       : Started creating SchoolClassSubject.
+2023-03-10 15:32:10.840  INFO 16824 --- [http-nio-8080-exec-3] c.f.c.SchoolClassSubjectController       : Finished creating subject.
+2023-03-10 15:32:43.981  INFO 16824 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 15:32:44.015  INFO 16824 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:32:44.018  INFO 16824 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 15:32:44.051  INFO 16824 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:32:44.055  INFO 16824 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 15:32:44.067  INFO 16824 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 15:32:44.214  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 16824 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:32:44.215  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:32:44.510  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:32:44.602  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 91 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:32:44.869  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:32:44.877  INFO 16824 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:32:44.879  INFO 16824 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:32:44.952  INFO 16824 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:32:44.952  INFO 16824 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 733 ms
+2023-03-10 15:32:45.080  INFO 16824 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:32:45.096  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 15:32:45.118  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 15:32:45.118  INFO 16824 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:32:45.432  INFO 16824 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:32:45.433  INFO 16824 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:32:45.659  WARN 16824 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:32:45.766  WARN 16824 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:32:45.821  INFO 16824 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:32:45.838  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:32:45.843  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.708 seconds (JVM running for 147.025)
+2023-03-10 15:32:45.845  INFO 16824 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:33:08.334  INFO 16824 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 15:33:08.370  INFO 16824 --- [Thread-7] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:33:08.385  INFO 16824 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:33:08.387  INFO 16824 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2023-03-10 15:33:08.399  INFO 16824 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2023-03-10 15:33:08.539  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 16824 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:33:08.541  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:33:08.813  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:33:08.877  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:33:08.986  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:33:08.987  INFO 16824 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:33:08.988  INFO 16824 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:33:09.031  INFO 16824 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:33:09.031  INFO 16824 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 483 ms
+2023-03-10 15:33:09.078  INFO 16824 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:33:09.090  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2023-03-10 15:33:09.106  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2023-03-10 15:33:09.106  INFO 16824 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:33:09.354  INFO 16824 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:33:09.355  INFO 16824 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:33:09.589  WARN 16824 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:33:09.678  WARN 16824 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:33:09.718  INFO 16824 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:33:09.734  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:33:09.739  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.278 seconds (JVM running for 170.921)
+2023-03-10 15:33:09.741  INFO 16824 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:35:57.817  INFO 16824 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 15:35:57.818  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 15:35:57.819  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 15:35:57.831  WARN 16824 --- [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type Integer is not present]
+2023-03-10 15:36:25.976  WARN 16824 --- [http-nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' not supported]
+2023-03-10 15:36:43.629  INFO 16824 --- [http-nio-8080-exec-5] c.f.c.SchoolClassSubjectController       : Started updating subject.
+2023-03-10 15:36:43.654  INFO 16824 --- [http-nio-8080-exec-5] c.f.c.SchoolClassSubjectController       : Finished updating subject.
+2023-03-10 15:47:16.800  INFO 16824 --- [http-nio-8080-exec-8] c.f.c.SchoolClassSubjectController       : Started updating subject.
+2023-03-10 15:47:16.800 ERROR 16824 --- [http-nio-8080-exec-8] c.f.c.SchoolClassSubjectController       : Id doesn't mach with subject id - 39
+2023-03-10 15:49:59.230  WARN 16824 --- [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'schoolClassSubjectId' for method parameter type Integer is not present]
+2023-03-10 15:50:29.381  INFO 16824 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 15:50:29.405  INFO 16824 --- [Thread-11] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:50:29.407  INFO 16824 --- [Thread-11] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 15:50:29.416  INFO 16824 --- [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:50:29.416  INFO 16824 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2023-03-10 15:50:29.421  INFO 16824 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
+2023-03-10 15:50:29.553  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 16824 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:50:29.554  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:50:29.815  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:50:29.882  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:50:29.986  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:50:29.987  INFO 16824 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:50:29.988  INFO 16824 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:50:30.027  INFO 16824 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:50:30.027  INFO 16824 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 470 ms
+2023-03-10 15:50:30.079  INFO 16824 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:50:30.088  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Starting...
+2023-03-10 15:50:30.104  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Start completed.
+2023-03-10 15:50:30.104  INFO 16824 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:50:30.308  INFO 16824 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:50:30.309  INFO 16824 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:50:30.521  WARN 16824 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:50:30.610  WARN 16824 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:50:30.655  INFO 16824 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:50:30.669  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:50:30.674  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.187 seconds (JVM running for 1211.856)
+2023-03-10 15:50:30.675  INFO 16824 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:50:32.743  INFO 16824 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 15:50:32.743  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 15:50:32.745  INFO 16824 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 15:50:32.748  INFO 16824 --- [http-nio-8080-exec-1] c.f.c.SchoolClassSubjectController       : Started setting teacher for SchoolClassSubject.
+2023-03-10 15:50:32.767  INFO 16824 --- [http-nio-8080-exec-1] c.f.c.SchoolClassSubjectController       : Finished setting teacher for SchoolClassSubject.
+2023-03-10 15:50:58.146  INFO 16824 --- [http-nio-8080-exec-3] c.f.c.SchoolClassSubjectController       : Started setting teacher for SchoolClassSubject.
+2023-03-10 15:50:58.153 ERROR 16824 --- [http-nio-8080-exec-3] c.f.c.SchoolClassSubjectController       : Missing teacher with id - 100
+2023-03-10 15:51:06.167  INFO 16824 --- [http-nio-8080-exec-4] c.f.c.SchoolClassSubjectController       : Started setting teacher for SchoolClassSubject.
+2023-03-10 15:51:06.171 ERROR 16824 --- [http-nio-8080-exec-4] c.f.c.SchoolClassSubjectController       : Missing ClassSubject for id - 44
+2023-03-10 15:52:32.404  INFO 16824 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2023-03-10 15:52:32.425  INFO 16824 --- [Thread-15] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:52:32.426  INFO 16824 --- [Thread-15] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 15:52:32.438  INFO 16824 --- [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:52:32.439  INFO 16824 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown initiated...
+2023-03-10 15:52:32.450  INFO 16824 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown completed.
+2023-03-10 15:52:32.579  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 16824 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 15:52:32.580  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 15:52:32.837  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 15:52:32.897  INFO 16824 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 9 JPA repository interfaces.
+2023-03-10 15:52:33.006  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 15:52:33.007  INFO 16824 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 15:52:33.007  INFO 16824 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 15:52:33.046  INFO 16824 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 15:52:33.046  INFO 16824 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 463 ms
+2023-03-10 15:52:33.095  INFO 16824 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 15:52:33.105  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Starting...
+2023-03-10 15:52:33.120  INFO 16824 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Start completed.
+2023-03-10 15:52:33.120  INFO 16824 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 15:52:33.303  INFO 16824 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 15:52:33.304  INFO 16824 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:52:33.510  WARN 16824 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 15:52:33.592  WARN 16824 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 15:52:33.647  INFO 16824 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 15:52:33.662  INFO 16824 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 15:52:33.668  INFO 16824 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.148 seconds (JVM running for 1334.85)
+2023-03-10 15:52:33.669  INFO 16824 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 15:52:35.136  INFO 16824 --- [RMI TCP Connection(2)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2023-03-10 15:52:35.147  INFO 16824 --- [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 15:52:35.153  INFO 16824 --- [RMI TCP Connection(2)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 15:52:35.154  INFO 16824 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown initiated...
+2023-03-10 15:52:35.159  INFO 16824 --- [RMI TCP Connection(2)-127.0.0.1] c.z.h.HikariDataSource                   : HikariPool-5 - Shutdown completed.
+2023-03-10 16:06:30.444  INFO 13144 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 13144 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:06:30.455  INFO 13144 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:06:30.551  INFO 13144 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:06:30.551  INFO 13144 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:06:31.667  INFO 13144 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:06:31.854  INFO 13144 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 165 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:06:32.652  INFO 13144 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:06:32.679  INFO 13144 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:06:32.679  INFO 13144 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:06:32.816  INFO 13144 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:06:32.816  INFO 13144 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2263 ms
+2023-03-10 16:06:33.024  INFO 13144 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:06:33.105  INFO 13144 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:06:33.334  INFO 13144 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:06:33.492  INFO 13144 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:06:34.083  INFO 13144 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:06:34.156  INFO 13144 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:06:35.446  INFO 13144 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:06:35.465  INFO 13144 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:06:36.182  WARN 13144 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:06:36.526  WARN 13144 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:06:36.715  INFO 13144 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:06:36.777  INFO 13144 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:06:36.790  INFO 13144 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.038 seconds (JVM running for 8.905)
+2023-03-10 16:07:15.701  INFO 13144 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:07:15.701  INFO 13144 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:07:15.704  INFO 13144 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms
+2023-03-10 16:08:40.693  INFO 6904 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 6904 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:08:40.706  INFO 6904 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:08:40.810  INFO 6904 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:08:40.811  INFO 6904 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:08:41.917  INFO 6904 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:08:42.069  INFO 6904 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 134 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:08:42.917  INFO 6904 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:08:42.944  INFO 6904 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:08:42.945  INFO 6904 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:08:43.078  INFO 6904 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:08:43.078  INFO 6904 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2266 ms
+2023-03-10 16:08:43.320  INFO 6904 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:08:43.404  INFO 6904 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:08:43.634  INFO 6904 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:08:43.846  INFO 6904 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:08:44.443  INFO 6904 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:08:44.518  INFO 6904 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:08:45.846  INFO 6904 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:08:45.866  INFO 6904 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:08:46.655  WARN 6904 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:08:47.052  WARN 6904 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:08:47.258  INFO 6904 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:08:47.332  INFO 6904 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:08:47.348  INFO 6904 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.362 seconds (JVM running for 9.316)
+2023-03-10 16:08:49.955  INFO 6904 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:08:49.955  INFO 6904 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:08:49.957  INFO 6904 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 16:09:22.719  INFO 6904 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:09:22.740  INFO 6904 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:09:22.743  INFO 6904 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:09:22.763  INFO 6904 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:09:22.767  INFO 6904 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:09:27.046  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 22232 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:09:27.062  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:09:27.168  INFO 22232 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:09:27.168  INFO 22232 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:09:28.494  INFO 22232 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:09:28.664  INFO 22232 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 151 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:09:29.457  INFO 22232 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:09:29.484  INFO 22232 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:09:29.484  INFO 22232 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:09:29.619  INFO 22232 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:09:29.619  INFO 22232 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2450 ms
+2023-03-10 16:09:29.852  INFO 22232 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:09:29.930  INFO 22232 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:09:30.163  INFO 22232 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:09:30.343  INFO 22232 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:09:30.803  INFO 22232 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:09:30.859  INFO 22232 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:09:32.324  INFO 22232 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:09:32.343  INFO 22232 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:09:33.680  WARN 22232 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:09:34.030  WARN 22232 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:09:34.218  INFO 22232 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:09:34.285  INFO 22232 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:09:34.298  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.988 seconds (JVM running for 9.594)
+2023-03-10 16:09:35.957  INFO 22232 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:09:35.958  INFO 22232 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:09:35.960  INFO 22232 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 16:10:26.269  INFO 22232 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:10:26.306  INFO 22232 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:10:26.309  INFO 22232 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:10:26.330  INFO 22232 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:10:26.334  INFO 22232 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:10:26.347  INFO 22232 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 16:10:26.537  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 22232 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:10:26.538  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:10:26.917  INFO 22232 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:10:27.036  INFO 22232 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 117 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:10:27.273  INFO 22232 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:10:27.275  INFO 22232 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:10:27.276  INFO 22232 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:10:27.336  INFO 22232 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:10:27.337  INFO 22232 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 793 ms
+2023-03-10 16:10:27.434  INFO 22232 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:10:27.446  INFO 22232 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 16:10:27.465  INFO 22232 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 16:10:27.466  INFO 22232 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:10:27.859  INFO 22232 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:10:27.860  INFO 22232 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:10:28.262  WARN 22232 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:10:28.404  WARN 22232 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:10:28.491  INFO 22232 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:10:28.522  INFO 22232 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:10:28.533  INFO 22232 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 2.101 seconds (JVM running for 63.829)
+2023-03-10 16:10:28.536  INFO 22232 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:10:31.970  INFO 20324 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 20324 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:10:31.983  INFO 20324 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:10:32.090  INFO 20324 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:10:32.090  INFO 20324 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:10:33.585  INFO 20324 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:10:33.748  INFO 20324 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 146 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:10:34.610  INFO 20324 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:10:34.637  INFO 20324 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:10:34.638  INFO 20324 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:10:34.765  INFO 20324 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:10:34.765  INFO 20324 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2674 ms
+2023-03-10 16:10:35.000  INFO 20324 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:10:35.077  INFO 20324 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:10:35.307  INFO 20324 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:10:35.469  INFO 20324 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:10:35.899  INFO 20324 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:10:35.952  INFO 20324 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:10:37.283  INFO 20324 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:10:37.302  INFO 20324 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:10:38.023  WARN 20324 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:10:38.541  WARN 20324 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:10:38.756  WARN 20324 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2023-03-10 16:10:38.801  WARN 20324 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+2023-03-10 16:10:38.807  INFO 20324 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:10:38.813  INFO 20324 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:10:38.837  INFO 20324 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 16:10:38.841  INFO 20324 --- [restartedMain] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:10:38.876  INFO 20324 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2023-03-10 16:10:38.914 ERROR 20324 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2023-03-10 16:10:53.301  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 19568 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:10:53.315  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:10:53.430  INFO 19568 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:10:53.430  INFO 19568 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:10:55.061  INFO 19568 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:10:55.237  INFO 19568 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 149 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:10:56.109  INFO 19568 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:10:56.139  INFO 19568 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:10:56.139  INFO 19568 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:10:56.277  INFO 19568 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:10:56.278  INFO 19568 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2846 ms
+2023-03-10 16:10:56.503  INFO 19568 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:10:56.596  INFO 19568 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:10:56.827  INFO 19568 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:10:56.984  INFO 19568 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:10:57.390  INFO 19568 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:10:57.446  INFO 19568 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:10:58.817  INFO 19568 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:10:58.842  INFO 19568 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:10:59.614  WARN 19568 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:11:00.021  WARN 19568 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:11:00.283  INFO 19568 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:11:00.395  INFO 19568 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:11:00.428  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 8.039 seconds (JVM running for 9.818)
+2023-03-10 16:11:28.078  INFO 19568 --- [http-nio-8080-exec-3] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:11:28.078  INFO 19568 --- [http-nio-8080-exec-3] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:11:28.079  INFO 19568 --- [http-nio-8080-exec-3] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 16:12:17.198  INFO 19568 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:12:17.231  INFO 19568 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:12:17.234  INFO 19568 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:12:17.252  INFO 19568 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:12:17.256  INFO 19568 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:12:17.271  INFO 19568 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 16:12:17.442  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 19568 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:12:17.444  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:12:17.802  INFO 19568 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:12:17.881  INFO 19568 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:12:18.020  INFO 19568 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:12:18.021  INFO 19568 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:12:18.022  INFO 19568 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:12:18.066  INFO 19568 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:12:18.066  INFO 19568 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 618 ms
+2023-03-10 16:12:18.128  INFO 19568 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:12:18.143  INFO 19568 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 16:12:18.165  INFO 19568 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 16:12:18.166  INFO 19568 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:12:18.514  INFO 19568 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:12:18.514  INFO 19568 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:12:18.784  WARN 19568 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:12:18.955  WARN 19568 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:12:19.025  INFO 19568 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:12:19.054  INFO 19568 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:12:19.069  INFO 19568 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.71 seconds (JVM running for 88.458)
+2023-03-10 16:12:19.072  INFO 19568 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:12:22.911  INFO 19568 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:12:22.911  INFO 19568 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:12:22.913  INFO 19568 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 16:18:40.521  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 18340 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:18:40.534  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:18:40.627  INFO 18340 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:18:40.627  INFO 18340 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:18:41.785  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:18:42.092  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 271 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:18:43.157  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:18:43.183  INFO 18340 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:18:43.184  INFO 18340 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:18:43.328  INFO 18340 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:18:43.328  INFO 18340 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2700 ms
+2023-03-10 16:18:43.556  INFO 18340 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:18:43.635  INFO 18340 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:18:43.869  INFO 18340 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:18:44.031  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:18:44.449  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:18:44.508  INFO 18340 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:18:46.020  INFO 18340 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:18:46.039  INFO 18340 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:18:46.800  WARN 18340 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:18:47.167  WARN 18340 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:18:47.376  INFO 18340 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:18:47.521  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:18:47.584  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.888 seconds (JVM running for 9.56)
+2023-03-10 16:18:49.875  INFO 18340 --- [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:18:49.876  INFO 18340 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:18:49.877  INFO 18340 --- [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 16:19:31.876  INFO 18340 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:19:31.904  INFO 18340 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:19:31.906  INFO 18340 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:19:31.922  INFO 18340 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:19:31.928  INFO 18340 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:19:31.943  INFO 18340 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 16:19:32.108  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 18340 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:19:32.110  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:19:32.441  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:19:32.515  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:19:32.635  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:19:32.636  INFO 18340 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:19:32.637  INFO 18340 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:19:32.679  INFO 18340 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:19:32.680  INFO 18340 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 565 ms
+2023-03-10 16:19:32.738  INFO 18340 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:19:32.748  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 16:19:32.766  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 16:19:32.766  INFO 18340 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:19:33.119  INFO 18340 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:19:33.119  INFO 18340 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:19:33.370  WARN 18340 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:19:33.482  WARN 18340 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:19:33.534  INFO 18340 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:19:33.560  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:19:33.567  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.543 seconds (JVM running for 55.544)
+2023-03-10 16:19:33.569  INFO 18340 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:19:37.726  INFO 18340 --- [http-nio-8080-exec-4] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:19:37.726  INFO 18340 --- [http-nio-8080-exec-4] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:19:37.727  INFO 18340 --- [http-nio-8080-exec-4] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2023-03-10 16:21:38.878  INFO 18340 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:21:38.900  INFO 18340 --- [Thread-7] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:21:38.902  INFO 18340 --- [Thread-7] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:21:38.912  INFO 18340 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:21:38.913  INFO 18340 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown initiated...
+2023-03-10 16:21:38.924  INFO 18340 --- [Thread-7] c.z.h.HikariDataSource                   : HikariPool-2 - Shutdown completed.
+2023-03-10 16:21:39.090  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 18340 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:21:39.091  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:21:39.405  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:21:39.481  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:21:39.605  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:21:39.606  INFO 18340 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:21:39.607  INFO 18340 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:21:39.660  INFO 18340 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:21:39.660  INFO 18340 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 564 ms
+2023-03-10 16:21:39.721  INFO 18340 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:21:39.736  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Starting...
+2023-03-10 16:21:39.755  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-3 - Start completed.
+2023-03-10 16:21:39.755  INFO 18340 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:21:40.052  INFO 18340 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:21:40.052  INFO 18340 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:21:40.337  WARN 18340 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:21:40.526  WARN 18340 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:21:40.639  INFO 18340 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:21:40.679  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:21:40.693  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.688 seconds (JVM running for 182.67)
+2023-03-10 16:21:40.701  INFO 18340 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:21:44.475  INFO 18340 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:21:44.501  INFO 18340 --- [Thread-11] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:21:44.517  INFO 18340 --- [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:21:44.518  INFO 18340 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown initiated...
+2023-03-10 16:21:44.528  INFO 18340 --- [Thread-11] c.z.h.HikariDataSource                   : HikariPool-3 - Shutdown completed.
+2023-03-10 16:21:44.700  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 18340 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:21:44.701  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:21:45.044  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:21:45.128  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:21:45.275  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:21:45.277  INFO 18340 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:21:45.277  INFO 18340 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:21:45.317  INFO 18340 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:21:45.317  INFO 18340 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 611 ms
+2023-03-10 16:21:45.374  INFO 18340 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:21:45.386  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Starting...
+2023-03-10 16:21:45.410  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-4 - Start completed.
+2023-03-10 16:21:45.410  INFO 18340 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:21:45.647  INFO 18340 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:21:45.647  INFO 18340 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:21:45.963  WARN 18340 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:21:46.188  WARN 18340 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:21:46.293  INFO 18340 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:21:46.326  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:21:46.339  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.729 seconds (JVM running for 188.315)
+2023-03-10 16:21:46.342  INFO 18340 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:22:17.354  INFO 18340 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:22:17.368  INFO 18340 --- [Thread-15] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:22:17.381  INFO 18340 --- [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:22:17.381  INFO 18340 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown initiated...
+2023-03-10 16:22:17.391  INFO 18340 --- [Thread-15] c.z.h.HikariDataSource                   : HikariPool-4 - Shutdown completed.
+2023-03-10 16:22:17.534  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 18340 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:22:17.535  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:22:17.845  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:22:17.915  INFO 18340 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:22:18.024  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:22:18.025  INFO 18340 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:22:18.026  INFO 18340 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:22:18.065  INFO 18340 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:22:18.065  INFO 18340 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 527 ms
+2023-03-10 16:22:18.138  INFO 18340 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:22:18.151  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Starting...
+2023-03-10 16:22:18.179  INFO 18340 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-5 - Start completed.
+2023-03-10 16:22:18.179  INFO 18340 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:22:18.397  INFO 18340 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:22:18.397  INFO 18340 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:22:18.896  WARN 18340 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:22:19.005  WARN 18340 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:22:19.049  INFO 18340 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:22:19.068  INFO 18340 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:22:19.077  INFO 18340 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.612 seconds (JVM running for 221.053)
+2023-03-10 16:22:19.080  INFO 18340 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:27:45.179  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 7268 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:27:45.193  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:27:45.284  INFO 7268 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2023-03-10 16:27:45.284  INFO 7268 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2023-03-10 16:27:46.474  INFO 7268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:27:46.694  INFO 7268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 203 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:27:47.631  INFO 7268 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:27:47.658  INFO 7268 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:27:47.659  INFO 7268 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:27:47.801  INFO 7268 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:27:47.801  INFO 7268 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2516 ms
+2023-03-10 16:27:48.019  INFO 7268 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:27:48.101  INFO 7268 --- [restartedMain] o.h.Version                              : HHH000412: Hibernate ORM core version 5.6.15.Final
+2023-03-10 16:27:48.339  INFO 7268 --- [restartedMain] o.h.a.c.Version                          : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-03-10 16:27:48.513  INFO 7268 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2023-03-10 16:27:48.916  INFO 7268 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2023-03-10 16:27:48.964  INFO 7268 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:27:50.494  INFO 7268 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:27:50.511  INFO 7268 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:27:51.285  WARN 7268 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:27:51.631  WARN 7268 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:27:51.816  INFO 7268 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:27:51.879  INFO 7268 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:27:51.892  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 7.398 seconds (JVM running for 9.069)
+2023-03-10 16:28:04.569  INFO 7268 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:28:04.570  INFO 7268 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:28:04.573  INFO 7268 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2023-03-10 16:29:31.505  INFO 7268 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2023-03-10 16:29:31.535  INFO 7268 --- [Thread-5] o.a.c.c.StandardService                  : Stopping service [Tomcat]
+2023-03-10 16:29:31.538  INFO 7268 --- [Thread-5] o.a.c.c.C.[.[.[/]                        : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2023-03-10 16:29:31.557  INFO 7268 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:29:31.561  INFO 7268 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2023-03-10 16:29:31.576  INFO 7268 --- [Thread-5] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2023-03-10 16:29:31.769  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : Starting FinalProjectApplication using Java 17.0.4.1 on DESKTOP-0P7MVEJ with PID 7268 (C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary\target\classes started by brank in C:\Users\brank\Documents\workspace-spring-tool-suite-4-4.16.1.RELEASE\school_diary)
+2023-03-10 16:29:31.770  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : No active profile set, falling back to 1 default profile: "default"
+2023-03-10 16:29:32.202  INFO 7268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-03-10 16:29:32.277  INFO 7268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 9 JPA repository interfaces.
+2023-03-10 16:29:32.405  INFO 7268 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat initialized with port(s): 8080 (http)
+2023-03-10 16:29:32.406  INFO 7268 --- [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2023-03-10 16:29:32.407  INFO 7268 --- [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/9.0.71]
+2023-03-10 16:29:32.453  INFO 7268 --- [restartedMain] o.a.c.c.C.[.[.[/]                        : Initializing Spring embedded WebApplicationContext
+2023-03-10 16:29:32.453  INFO 7268 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 677 ms
+2023-03-10 16:29:32.512  INFO 7268 --- [restartedMain] o.h.j.i.u.LogHelper                      : HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-03-10 16:29:32.523  INFO 7268 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Starting...
+2023-03-10 16:29:32.543  INFO 7268 --- [restartedMain] c.z.h.HikariDataSource                   : HikariPool-2 - Start completed.
+2023-03-10 16:29:32.544  INFO 7268 --- [restartedMain] o.h.d.Dialect                            : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2023-03-10 16:29:32.898  INFO 7268 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-03-10 16:29:32.898  INFO 7268 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-03-10 16:29:33.152  WARN 7268 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-03-10 16:29:33.262  WARN 7268 --- [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2023-03-10 16:29:33.316  INFO 7268 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2023-03-10 16:29:33.338  INFO 7268 --- [restartedMain] o.s.b.w.e.t.TomcatWebServer              : Tomcat started on port(s): 8080 (http) with context path ''
+2023-03-10 16:29:33.344  INFO 7268 --- [restartedMain] c.f.FinalProjectApplication              : Started FinalProjectApplication in 1.682 seconds (JVM running for 110.52)
+2023-03-10 16:29:33.346  INFO 7268 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2023-03-10 16:30:13.048  INFO 7268 --- [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-03-10 16:30:13.048  INFO 7268 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2023-03-10 16:30:13.050  INFO 7268 --- [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms

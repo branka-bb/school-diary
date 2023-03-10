@@ -10,13 +10,13 @@ import com.final_project.entities.TeacherEntity;
 
 public interface TeacherService {
 
-	public TeacherEntity CreateTeacher(CreateTeacherDTO newTeacher);
-	public Iterable<TeacherEntity> GetAll();
-	public Optional<TeacherEntity> GetById(int id);
-	public TeacherEntity GetByUsername(String username);
-	public TeacherEntity UpdateTeacher(TeacherEntity currentTeacher, UpdateTeacherDTO updatedTeacher);
-	public TeacherEntity DeleteTeacher(TeacherEntity teacher);
-	public TeacherEntity AddSubject(TeacherEntity teacher, SchoolClassSubjectEntity subject);
+	public TeacherEntity createTeacher(CreateTeacherDTO newTeacher);
+	public Iterable<TeacherEntity> getAll();
+	public Optional<TeacherEntity> getById(int id);
+	public TeacherEntity getByUsername(String username);
+	public TeacherEntity updateTeacher(TeacherEntity currentTeacher, UpdateTeacherDTO updatedTeacher);
+	public TeacherEntity deleteTeacher(TeacherEntity teacher);
+	public TeacherEntity addSubject(TeacherEntity teacher, SchoolClassSubjectEntity subject);
 	
 	
 }

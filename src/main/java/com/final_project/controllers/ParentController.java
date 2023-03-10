@@ -30,7 +30,7 @@ public class ParentController {
 	// CREATE NEW PARENT
 	@RequestMapping(method = RequestMethod.POST)
 	public ResponseEntity<?> createParent(@RequestBody CreateParentDTO newParent) {
-		ParentEntity parent = parentService.GetByUsername(newParent.getUsername());
+		ParentEntity parent = parentService.getByUsername(newParent.getUsername());
 		
 		if (parent != null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Parent with that username already exists."), HttpStatus.BAD_REQUEST);
@@ -40,7 +40,7 @@ public class ParentController {
 			return new ResponseEntity<RESTError>(new RESTError(2, "Passwords do not match."), HttpStatus.BAD_REQUEST);
 		}
 		
-		parent = parentService.CreateParent(newParent);
+		parent = parentService.createParent(newParent);
 
 		ParentDTO parentDTO = new ParentDTO(parent);
 
@@ -51,7 +51,7 @@ public class ParentController {
 	// GET ALL PARENTS
 	@RequestMapping(method = RequestMethod.GET)
 	public ResponseEntity<?> getAll() {
-		Iterable<ParentEntity> parents = parentService.GetAll();
+		Iterable<ParentEntity> parents = parentService.getAll();
 
 		List<ParentDTO> parentsReturn = new ArrayList<ParentDTO>();
 		for (ParentEntity parent : parents) {
@@ -63,7 +63,7 @@ public class ParentController {
 		// GET BY ID
 		@RequestMapping(method = RequestMethod.GET, path = "/{id}")
 		public ResponseEntity<?> getById(@PathVariable Integer id) {
-			Optional<ParentEntity> optionalParent = parentService.GetById(id);
+			Optional<ParentEntity> optionalParent = parentService.getById(id);
 
 			if (optionalParent.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
@@ -82,7 +82,7 @@ public class ParentController {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Ids do not match."), HttpStatus.BAD_REQUEST);
 			}
 			
-			Optional<ParentEntity> optionalParent = parentService.GetById(id);
+			Optional<ParentEntity> optionalParent = parentService.getById(id);
 			
 			if (optionalParent.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
@@ -90,7 +90,7 @@ public class ParentController {
 			
 			ParentEntity currentParent = optionalParent.get();
 			
-			currentParent = parentService.UpdateParent(currentParent, updatedParent);
+			currentParent = parentService.updateParent(currentParent, updatedParent);
 			ParentDTO parentDTO = new ParentDTO(currentParent);
 			return new ResponseEntity<ParentDTO>(parentDTO, HttpStatus.OK);
 		}
@@ -98,7 +98,7 @@ public class ParentController {
 		// DELETE PARENT
 		@RequestMapping(method = RequestMethod.DELETE, path = "/{id}")
 		public ResponseEntity<?> deleteParent(@PathVariable Integer id) {
-			Optional<ParentEntity> optionalParent = parentService.GetById(id);
+			Optional<ParentEntity> optionalParent = parentService.getById(id);
 
 			if (optionalParent.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
@@ -106,7 +106,7 @@ public class ParentController {
 			
 			ParentEntity parent = optionalParent.get();
 			ParentDTO parentDTO = new ParentDTO(parent);
-			parent = parentService.DeleteParent(parent);
+			parent = parentService.deleteParent(parent);
 			
 					
 			return new ResponseEntity<ParentDTO>(parentDTO, HttpStatus.OK);

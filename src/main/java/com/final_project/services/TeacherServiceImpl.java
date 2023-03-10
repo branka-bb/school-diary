@@ -19,7 +19,7 @@ public class TeacherServiceImpl implements TeacherService {
 	public TeacherRepository teacherRepository;
 	
 	@Override
-	public TeacherEntity CreateTeacher(CreateTeacherDTO newTeacher) {
+	public TeacherEntity createTeacher(CreateTeacherDTO newTeacher) {
 		TeacherEntity teacher = new TeacherEntity();
 		teacher.setPassword(newTeacher.getPassword());
 		teacher.setFirstName(newTeacher.getFirstName());
@@ -33,25 +33,25 @@ public class TeacherServiceImpl implements TeacherService {
 	
 	
 	@Override
-	public Iterable<TeacherEntity> GetAll() {
+	public Iterable<TeacherEntity> getAll() {
 		return teacherRepository.findAll();
 	}
 	
 	
 	@Override
-	public Optional<TeacherEntity> GetById(int id) {
+	public Optional<TeacherEntity> getById(int id) {
 		return teacherRepository.findById(id);
 	}
 	
 	
-	@Override public TeacherEntity GetByUsername(String username) {
+	@Override public TeacherEntity getByUsername(String username) {
 		return teacherRepository.findByUsername(username);
 	}
 	
 	
 
 	@Override
-	public TeacherEntity UpdateTeacher(TeacherEntity currentTeacher, UpdateTeacherDTO updatedTeacher) {
+	public TeacherEntity updateTeacher(TeacherEntity currentTeacher, UpdateTeacherDTO updatedTeacher) {
 		if (updatedTeacher.getFirstName() != null) {
 			currentTeacher.setFirstName(updatedTeacher.getFirstName());
 		}
@@ -67,7 +67,7 @@ public class TeacherServiceImpl implements TeacherService {
 
 	
 	@Override
-	public TeacherEntity DeleteTeacher(TeacherEntity admin) {
+	public TeacherEntity deleteTeacher(TeacherEntity admin) {
 		teacherRepository.delete(admin);
 		
 		return admin;
@@ -75,7 +75,7 @@ public class TeacherServiceImpl implements TeacherService {
 
 
 	@Override
-	public TeacherEntity AddSubject(TeacherEntity teacher, SchoolClassSubjectEntity subject) {
+	public TeacherEntity addSubject(TeacherEntity teacher, SchoolClassSubjectEntity subject) {
 		
 		if (teacher.getTeacherSubjects() != null) {
 			subject.setTeacher(teacher);

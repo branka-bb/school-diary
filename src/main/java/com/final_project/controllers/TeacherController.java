@@ -18,7 +18,7 @@ import com.final_project.entities.TeacherEntity;
 import com.final_project.dto.CreateTeacherDTO;
 import com.final_project.dto.TeacherDTO;
 import com.final_project.dto.UpdateTeacherDTO;
-import com.final_project.services.SubjectService;
+import com.final_project.services.SchoolClassSubjectService;
 import com.final_project.services.TeacherService;
 import com.final_project.utils.RESTError;
 
@@ -30,13 +30,13 @@ public class TeacherController {
 	public TeacherService teacherService;
 	
 	@Autowired
-	public SubjectService subjectService;	
+	public SchoolClassSubjectService schoolClassSubjectService;	
 	
 	
 	// ADD NEW TEACHERS
 	@RequestMapping(method = RequestMethod.POST)
 	public ResponseEntity<?> createTeacher(@RequestBody CreateTeacherDTO newTeacher) {
-		TeacherEntity teacher = teacherService.GetByUsername(newTeacher.getUsername());
+		TeacherEntity teacher = teacherService.getByUsername(newTeacher.getUsername());
 		
 		if (teacher != null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Teacher with that username already exists."), HttpStatus.BAD_REQUEST);
@@ -46,7 +46,7 @@ public class TeacherController {
 			return new ResponseEntity<RESTError>(new RESTError(2, "Passwords do not match."), HttpStatus.BAD_REQUEST);
 		}
 		
-		teacher = teacherService.CreateTeacher(newTeacher);
+		teacher = teacherService.createTeacher(newTeacher);
 
 		TeacherDTO teacherDTO = new TeacherDTO(teacher);
 
@@ -56,7 +56,7 @@ public class TeacherController {
 		// GET ALL TEACHERS
 		@RequestMapping(method = RequestMethod.GET)
 		public ResponseEntity<?> getAll() {
-			Iterable<TeacherEntity> teachers = teacherService.GetAll();
+			Iterable<TeacherEntity> teachers = teacherService.getAll();
 			
 			List<TeacherDTO> teachersReturn = new ArrayList<TeacherDTO>();
 			for (TeacherEntity teacher : teachers) {
@@ -69,7 +69,7 @@ public class TeacherController {
 		// GET BY ID
 		@RequestMapping(method = RequestMethod.GET, path = "/{id}")
 		public ResponseEntity<?> getById(@PathVariable Integer id) {
-			Optional<TeacherEntity> optionalTeacher = teacherService.GetById(id);
+			Optional<TeacherEntity> optionalTeacher = teacherService.getById(id);
 
 			if (optionalTeacher.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."),
@@ -92,13 +92,13 @@ public class TeacherController {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Ids do not match."), HttpStatus.BAD_REQUEST);
 			}
 			
-			Optional<TeacherEntity> optionalTeacher = teacherService.GetById(id);
+			Optional<TeacherEntity> optionalTeacher = teacherService.getById(id);
 			if (optionalTeacher.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
 			}
 			TeacherEntity currentTeacher = optionalTeacher.get();
 			
-			currentTeacher = teacherService.UpdateTeacher(currentTeacher, updatedTeacher);
+			currentTeacher = teacherService.updateTeacher(currentTeacher, updatedTeacher);
 			TeacherDTO teacherDTO = new TeacherDTO(currentTeacher);
 			return new ResponseEntity<TeacherDTO>(teacherDTO, HttpStatus.OK);
 		}
@@ -106,13 +106,13 @@ public class TeacherController {
 		// DELETE TEACHER
 		@RequestMapping(method = RequestMethod.DELETE, path = "/{id}")
 		public ResponseEntity<?> deleteAdmin(@PathVariable Integer id) {
-			Optional<TeacherEntity> optionalTeacher = teacherService.GetById(id);
+			Optional<TeacherEntity> optionalTeacher = teacherService.getById(id);
 
 			if (optionalTeacher.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
 			}
 
-			TeacherEntity teacher = teacherService.DeleteTeacher(optionalTeacher.get());
+			TeacherEntity teacher = teacherService.deleteTeacher(optionalTeacher.get());
 			TeacherDTO teacherDTO = new TeacherDTO(teacher);
 					
 			return new ResponseEntity<TeacherDTO>(teacherDTO, HttpStatus.OK);
@@ -122,19 +122,19 @@ public class TeacherController {
 		//ako ne bude radilo stavi /{id}/subject     (@PathVariable Integer id, @RequestParam Integer subjectId) 
 		public ResponseEntity<?> AddSubject(@PathVariable Integer id, @PathVariable Integer subjectId) {
 			
-			Optional<TeacherEntity> optionalTeacher = teacherService.GetById(id);
+			Optional<TeacherEntity> optionalTeacher = teacherService.getById(id);
 			if (optionalTeacher.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(1, "Could not find teacher with that id."), HttpStatus.NOT_FOUND);
 			}
 			TeacherEntity teacher = optionalTeacher.get();
 			
-			Optional<SchoolClassSubjectEntity> optionalSubject = subjectService.GetById(id);
+			Optional<SchoolClassSubjectEntity> optionalSubject = schoolClassSubjectService.getById(id);
 			if (optionalSubject.isEmpty()) {
 				return new ResponseEntity<RESTError>(new RESTError(2, "Could not find subject with that id."), HttpStatus.NOT_FOUND);
 			}
 			SchoolClassSubjectEntity subject = optionalSubject.get();
 			
-			teacherService.AddSubject(teacher, subject);
+			teacherService.addSubject(teacher, subject);
 			return new ResponseEntity<String>("Subject added to teacher succesfully.", HttpStatus.OK);
 			
 		

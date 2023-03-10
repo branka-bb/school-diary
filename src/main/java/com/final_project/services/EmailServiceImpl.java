@@ -5,7 +5,6 @@ import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.stereotype.Service;
 
-import com.final_project.dto.EmailDTO;
 
 @Service
 public class EmailServiceImpl implements EmailService{
@@ -17,14 +16,7 @@ public class EmailServiceImpl implements EmailService{
 	
 	
 	@Override
-	public void sendSimpleMessage(EmailDTO emailDTO) {
-		// 1. create a new message
-		SimpleMailMessage message = new SimpleMailMessage();
-		// 2. set to, subject, text of created message
-		message.setTo(emailDTO.getTo());
-		message.setSubject(emailDTO.getSubject());
-		message.setText(emailDTO.getText());
-		// 3. send the message
+	public void sendSimpleMessage(SimpleMailMessage message) {
 		emailSender.send(message);
 	}
 

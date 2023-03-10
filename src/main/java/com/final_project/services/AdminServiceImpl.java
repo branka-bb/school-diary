@@ -16,7 +16,7 @@ public class AdminServiceImpl implements AdminService {
 	public AdminRepository adminRepository;
 	
 	@Override
-	public AdminEntity CreateAdmin(CreateAdminDTO newAdmin) {
+	public AdminEntity createAdmin(CreateAdminDTO newAdmin) {
 		AdminEntity admin = new AdminEntity();
 		admin.setPassword(newAdmin.getPassword());
 		admin.setFirstName(newAdmin.getFirstName());
@@ -29,25 +29,25 @@ public class AdminServiceImpl implements AdminService {
 	}
 	
 	@Override
-	public Iterable<AdminEntity> GetAll() {
+	public Iterable<AdminEntity> getAll() {
 		return adminRepository.findAll();
 	}
 	
 	
 	@Override
-	public AdminEntity GetById(int id) {
+	public AdminEntity getById(int id) {
 		return adminRepository.findById(id).get();
 	}
 	
 
-	@Override public AdminEntity GetByUsername(String username) {
+	@Override public AdminEntity getByUsername(String username) {
 		return adminRepository.findByUsername(username);
 	}
 	
 
 	
 	@Override
-	public AdminEntity UpdateAdmin(AdminEntity currentAdmin, UpdateAdminDTO updatedAdmin) {
+	public AdminEntity updateAdmin(AdminEntity currentAdmin, UpdateAdminDTO updatedAdmin) {
 		if (updatedAdmin.getFirstName() != null) {
 			currentAdmin.setFirstName(updatedAdmin.getFirstName());
 		}
@@ -61,7 +61,7 @@ public class AdminServiceImpl implements AdminService {
 	}
 	
 	@Override
-	public AdminEntity DeleteAdmin(AdminEntity admin) {
+	public AdminEntity deleteAdmin(AdminEntity admin) {
 		adminRepository.delete(admin);
 		
 		return admin;

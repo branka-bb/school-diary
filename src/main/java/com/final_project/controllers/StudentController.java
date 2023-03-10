@@ -10,6 +10,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.mail.SimpleMailMessage;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -28,10 +29,11 @@ import com.final_project.entities.SchoolClassSubjectEntity;
 import com.final_project.entities.Semestar;
 import com.final_project.entities.StudentEntity;
 import com.final_project.entities.TeacherEntity;
+import com.final_project.services.EmailService;
 import com.final_project.services.MarkService;
 import com.final_project.services.ParentService;
 import com.final_project.services.StudentService;
-import com.final_project.services.SubjectService;
+import com.final_project.services.SchoolClassSubjectService;
 import com.final_project.services.TeacherService;
 import com.final_project.utils.RESTError;
 
@@ -46,7 +48,7 @@ public class StudentController {
 	public StudentService studentService;
 	
 	@Autowired
-	public SubjectService subjectService;
+	public SchoolClassSubjectService schoolClassSubjectService;
 	
 	@Autowired
 	public MarkService markService;
@@ -54,13 +56,16 @@ public class StudentController {
 	@Autowired
 	public ParentService parentService;
 	
+	@Autowired
+	public EmailService emailService;
+	
 	private final Logger logger = (Logger) LoggerFactory.getLogger(this.getClass());
 	
 
 	// ADD NEW STUDENT
 	@RequestMapping(method = RequestMethod.POST)
 	public ResponseEntity<?> createStudent(@RequestBody CreateStudentDTO newStudent) {
-		StudentEntity student = studentService.GetByUsername(newStudent.getUsername());
+		StudentEntity student = studentService.getByUsername(newStudent.getUsername());
 
 		if (student != null) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Student with that username already exists."),
@@ -71,7 +76,7 @@ public class StudentController {
 			return new ResponseEntity<RESTError>(new RESTError(2, "Passwords do not match."), HttpStatus.BAD_REQUEST);
 		}
 
-		student = studentService.CreateStudent(newStudent);
+		student = studentService.createStudent(newStudent);
 
 		StudentDTO studentDTO = new StudentDTO(student);
 
@@ -83,7 +88,7 @@ public class StudentController {
 	// GET ALL STUDENTS
 	@RequestMapping(method = RequestMethod.GET)
 	public ResponseEntity<?> getAll() {
-		Iterable<StudentEntity> students = studentService.GetAll();
+		Iterable<StudentEntity> students = studentService.getAll();
 
 		List<StudentDTO> studentsReturn = new ArrayList<StudentDTO>();
 		for (StudentEntity student : students) {
@@ -95,7 +100,7 @@ public class StudentController {
 	// GET BY ID
 	@RequestMapping(method = RequestMethod.GET, path = "/{id}")
 	public ResponseEntity<?> getById(@PathVariable Integer id) {
-		Optional<StudentEntity> optionalStudent = studentService.GetById(id);
+		Optional<StudentEntity> optionalStudent = studentService.getById(id);
 		if (optionalStudent.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."), HttpStatus.NOT_FOUND);
 		}
@@ -114,14 +119,14 @@ public class StudentController {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Ids do not match."), HttpStatus.BAD_REQUEST);
 		}
 
-		Optional<StudentEntity> optionalStudent = studentService.GetById(updatedStudent.getId());
+		Optional<StudentEntity> optionalStudent = studentService.getById(updatedStudent.getId());
 		if (optionalStudent.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."),
 					HttpStatus.NOT_FOUND);
 		}
 		StudentEntity currentStudent = optionalStudent.get();
 
-		currentStudent = studentService.UpdateStudent(currentStudent, updatedStudent);
+		currentStudent = studentService.updateStudent(currentStudent, updatedStudent);
 		StudentDTO studentDTO = new StudentDTO(currentStudent);
 		return new ResponseEntity<StudentDTO>(studentDTO, HttpStatus.OK);
 	}
@@ -129,7 +134,7 @@ public class StudentController {
 	// DELETE STUDENT
 	@RequestMapping(method = RequestMethod.DELETE, path = "/{id}")
 	public ResponseEntity<?> deleteStudent(@PathVariable Integer id) {
-		Optional<StudentEntity> optionalStudent = studentService.GetById(id);
+		Optional<StudentEntity> optionalStudent = studentService.getById(id);
 		if (optionalStudent.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find user with that id."),
 					HttpStatus.NOT_FOUND);
@@ -137,7 +142,7 @@ public class StudentController {
 		StudentEntity student = optionalStudent.get();
 
 		StudentDTO studentDTO = new StudentDTO(student);
-		student = studentService.DeleteStudent(student);
+		student = studentService.deleteStudent(student);
 		
 
 		return new ResponseEntity<StudentDTO>(studentDTO, HttpStatus.OK);
@@ -148,7 +153,7 @@ public class StudentController {
 	@RequestMapping(method = RequestMethod.POST, path = "mark")
 	public ResponseEntity<?> rateStudent(@RequestBody RateStudentDTO rateStudentDto) {
 		logger.info("Started rating student.");
-		Optional<StudentEntity> optionalStudent = studentService.GetById(rateStudentDto.getStudentId());
+		Optional<StudentEntity> optionalStudent = studentService.getById(rateStudentDto.getStudentId());
 		if (optionalStudent.isEmpty()) {
 			logger.error("Missing student for id " + rateStudentDto.getStudentId());
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find student with that id."),
@@ -156,15 +161,15 @@ public class StudentController {
 		}
 		StudentEntity student = optionalStudent.get();
 
-		Optional<TeacherEntity> optionalTeacher = teacherService.GetById(rateStudentDto.getTeacherId());
+		Optional<TeacherEntity> optionalTeacher = teacherService.getById(rateStudentDto.getTeacherId());
 		if (optionalTeacher.isEmpty()) {
-			logger.error("Missing teacher for id " + rateStudentDto.getStudentId());
+			logger.error("Missing teacher for id " + rateStudentDto.getTeacherId());
 			return new ResponseEntity<RESTError>(new RESTError(2, "Could not find teacher with that id."),
 					HttpStatus.NOT_FOUND);
 		}
 		TeacherEntity teacher = optionalTeacher.get();
 
-		Optional<SchoolClassSubjectEntity> optionalSubject = subjectService.GetById(rateStudentDto.getSubjectId());
+		Optional<SchoolClassSubjectEntity> optionalSubject = schoolClassSubjectService.getById(rateStudentDto.getSubjectId());
 		if (optionalSubject.isEmpty()) {
 			logger.error("Missing subject for id " + rateStudentDto.getSubjectId());
 			return new ResponseEntity<RESTError>(new RESTError(3, "Could not find subject with that id."),
@@ -194,8 +199,19 @@ public class StudentController {
 		mark.setMarkValue(rateStudentDto.getMarkValue());
 		mark.setDateOfMark(new Date());
 
-		markService.RateStudent(mark);
-
+		markService.rateStudent(mark);
+		
+		if (student.getParent() != null) {
+			SimpleMailMessage email = new SimpleMailMessage();
+			email.setTo(student.getParent().getEmail());
+			email.setSubject("Child rated.");
+			email.setText("Your child " + student.getFirstName() + " " + student.getLastName() + ", received a mark: "
+				+ mark.getMarkValue() + ", from subject: " + subject.getSubject().getName());
+			
+			emailService.sendSimpleMessage(email);
+		}
+		
+		
 		logger.info("Finished rating student.");
 		return new ResponseEntity<String>("Student rated succesfully.", HttpStatus.OK);
 	}
@@ -204,7 +220,7 @@ public class StudentController {
 	@RequestMapping(method = RequestMethod.GET, path = "/{id}/marks")
 	public ResponseEntity<?> getMarksByStudentId(@PathVariable Integer id, @RequestParam(required = false) Semestar semestar, @RequestParam(required = false) String subjectName) {
 
-		 Iterable<MarkEntity> marks = markService.GetStudentMarks(id, semestar, subjectName);
+		 Iterable<MarkEntity> marks = markService.getStudentMarks(id, semestar, subjectName);
 		//Iterable<MarkEntity> marks = markService.GetStudentMarks(id);
 		List<MarkDTO> markDtos = new ArrayList<MarkDTO>();
 
@@ -229,14 +245,14 @@ public class StudentController {
 	@RequestMapping(method = RequestMethod.PUT, path = "/marks/{markId}/{markValue}")
 	public ResponseEntity<?> changeMark(@PathVariable Integer markId, @PathVariable MarkValue markValue) {
 		
-		Optional<MarkEntity> optMark = markService.GetById(markId);
+		Optional<MarkEntity> optMark = markService.getById(markId);
 		if (optMark.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find mark with that id."),
 					HttpStatus.NOT_FOUND);
 		}
 		MarkEntity mark = optMark.get();
 		
-		markService.UpdateMarkValue(mark, markValue);
+		markService.updateMarkValue(mark, markValue);
 		
 		return new ResponseEntity<String>("Changed mark value succesfully!", HttpStatus.OK);
 	}
@@ -246,7 +262,7 @@ public class StudentController {
 	@RequestMapping(method = RequestMethod.POST, path = "/{studentId}/parent/{parentId}")
 	public ResponseEntity<?> setParentForStudent(@PathVariable Integer studentId, @PathVariable Integer parentId) {
 		
-		Optional<StudentEntity> optStudent = studentService.GetById(studentId);
+		Optional<StudentEntity> optStudent = studentService.getById(studentId);
 		if (optStudent.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(1, "Could not find student with that id."),
 					HttpStatus.NOT_FOUND);
@@ -258,7 +274,7 @@ public class StudentController {
 					HttpStatus.BAD_REQUEST);
 		}
 		
-		Optional<ParentEntity> optParent = parentService.GetById(parentId);
+		Optional<ParentEntity> optParent = parentService.getById(parentId);
 		if (optParent.isEmpty()) {
 			return new ResponseEntity<RESTError>(new RESTError(3, "Could not find parent with that id."),
 					HttpStatus.NOT_FOUND);
@@ -267,7 +283,7 @@ public class StudentController {
 		
 		student.setParent(parent);
 		
-		studentService.SetParentForStudent(student, parent);
+		studentService.setParentForStudent(student, parent);
 		
 		return new ResponseEntity<String>("Added parent succesfully!", HttpStatus.OK);
 	}

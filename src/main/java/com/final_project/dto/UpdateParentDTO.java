@@ -7,8 +7,8 @@ import javax.validation.constraints.Size;
 
 public class UpdateParentDTO {
 
+	@NotNull(message = "Parent id must be provided.")
 	private Integer id;
-
 
 	@NotNull(message = "First name must be provided.")
 	@Size(min=2, max=30, message = "First name must be between {min} and {max} characters long.")

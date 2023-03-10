@@ -1,11 +1,13 @@
 package com.final_project.services;
 
-import com.final_project.dto.EmailDTO;
+import org.springframework.mail.SimpleMailMessage;
+
+
 
 public interface EmailService {
 
 	
-	public void sendSimpleMessage(EmailDTO emailDTO);
+	public void sendSimpleMessage(SimpleMailMessage message);
 	
 
 	
