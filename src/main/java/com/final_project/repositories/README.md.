@@ -1,0 +1,18 @@
+# School Diary
+
+Web application for school administration, built as the final project of the Java Junior programme (BRAINS Academy, Vojvodina ICT Cluster).
+
+## Technologies
+Java 8, Spring Boot, Spring Data JPA (Hibernate), MySQL, Thymeleaf, Log4j2, Maven
+
+## Features
+- Separate controllers for admin, teacher, student and parent users
+- Data model: users, roles, school classes, subjects, marks, semesters
+- Email sending
+- File download
+- Logging with Log4j2
+
+## Running locally
+1. Create a MySQL database named `school_diary`.
+2. Set your database and mail credentials in `src/main/resources/application.properties`.
+3. Run `./mvnw spring-boot:run`
